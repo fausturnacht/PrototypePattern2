@@ -9,15 +9,15 @@ public class DocumentRegistry{
         spreadsheetPrototype = new SpreadsheetDocument("sales_data_q1.xlsx", 1000, 20);
     }
     public Document createPdfDocument(){
-        return pdfPrototype;
+        return pdfPrototype.clone();
     }
 
     public Document createTextDocument(){
-        return textDocumentPrototype;
+        return textDocumentPrototype.clone();
     }
 
     public Document createSpreadsheet(){   
-        return spreadsheetPrototype;
+        return spreadsheetPrototype.clone();
     }
 
     public Document getPdfPrototype(){
