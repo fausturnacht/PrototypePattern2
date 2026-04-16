@@ -21,4 +21,4 @@ Opening PDF Document: summary_report.pdf by Acme Corp (30 pages)
 ```
 
 ## UML Class Diagram
-![UML Class Diagram]()
+![UML Class Diagram](https://github.com/fausturnacht/PrototypePattern2/blob/d890d5b34a2de2d02a68a88390b67220b1bd1229/PrototypePattern2.png)
